@@ -1,2 +1,2 @@
-# Historias de Usuario Notificaciones
-Aquí encontraremos las historias de usuario para el módulo de notificaciones, haciendo posible el desarrollo del mismo sin ningún conflicto.
+# Notifications User Stories
+Here you will find the user stories for the notifications module, enabling its development without any conflicts.
