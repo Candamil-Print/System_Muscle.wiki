@@ -33,3 +33,5 @@ Encargado de procesar las solicitudes del usuario, aplicar la lógica del sistem
 - config/ → Archivos de configuración del sistema.
 - public/ → Punto de entrada del sistema y archivos públicos.
 
+Nota: Esta estructura de carpetas es provisional mientras progresa el proyecto.
+
