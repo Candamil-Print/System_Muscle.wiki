@@ -17,7 +17,7 @@
 - [[Sales Module]]
 - [[Inventory Module]]
 - [[Reports Module]]
-- [[Notifications Module]]
+- [[Modulo Notificaciones]]
 
 
 ## Prototype
