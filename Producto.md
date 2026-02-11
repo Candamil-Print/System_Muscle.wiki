@@ -1,17 +1,17 @@
-# ¿Qué es Sistema_Muscle?
+# ¿What is Sistema_Muscle?
 
-"Sistema_Muscle" es un producto tecnológico enfocado en la automatización de tareas que se operan de manera manual en los gimnasios.
+"Sistema_Muscle" is a technological product focused on automating tasks that are currently performed manually in gyms.
 
 ***
-## ¿Para que es Sistema_Muscle
+## ¿What is Sistema_Muscle for?
 
-"Sistema_Muscle" nace de la necesidad de los gimnasios de contar con un sistema capaz de automatizar los procesos manuales que se llevan a cabo en el flujo de trabajo de la empresa, como lo pueden ser:
-- Registrar un producto vendido dentro del establecimiento
-- Hacer cálculos matemáticos para la contabilidad y economía del establecimiento 
+"Sistema_Muscle" was created in response to the need for gyms to have a system capable of automating the manual processes involved in the company’s workflow, such as:
+- Recording products sold within the establishment
+- Performing mathematical calculations for the business’s accounting and financial management
 
-## ¿Qué problemas resuelve nuestro sistema?
-Resuelve problemas específicos, como lo son:
-- Registros de ventas manuales
-- Cálculos matemáticos tediosos
-- Reportes manuales
-- Gestión de inventario manual
+## ¿What problems does our system solve?
+It solves specific problems such as:
+- Manual sales records
+- Time-consuming mathematical calculations
+- Manual reporting
+- Manual inventory management
