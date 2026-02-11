@@ -1,37 +1,36 @@
-## Arquitectura 
+## Architecture
 
-"Sistema_Muscle" utiliza una arquitectura basada en el patrón MVC (Modelo – Vista – Controlador), permitiendo separar la lógica de negocio, la gestión de datos y la interfaz de usuario, facilitando el mantenimiento, organización y escalabilidad del sistema.
-
-***
-
-## Modelo (Model)
-
-Encargado de la gestión de datos y la comunicación con la base de datos.
-Aquí se manejarán las consultas, inserciones, actualizaciones y eliminación de información.
+"Sistema_Muscle" uses an architecture based on the MVC pattern (Model–View–Controller), allowing the separation of business logic, data management, and the user interface. This improves system maintainability, organization, and scalability.
 
 ***
 
-## Vista (View)
+## Model
 
-Encargada de la interfaz visual del sistema.
-Maneja la presentación de la información al usuario utilizando HTML, Tailwind CSS y JavaScript.
+Responsible for data management and communication with the database.
+It handles queries, insertions, updates, and deletions of information.
 
 ***
 
-## Controlador (Controller)
+## View
 
-Encargado de procesar las solicitudes del usuario, aplicar la lógica del sistema y coordinar la comunicación entre el Modelo y la Vista.
+Responsible for the system’s visual interface.
+It manages the presentation of information to the user using HTML, Tailwind CSS, and JavaScript.
 
-## Estructura de las carpetas
+***
+
+## Controller
+
+Responsible for processing user requests, applying system logic, and coordinating communication between the Model and the View.
+
+## Folder Structure
 
 <img width="755" height="412" alt="image" src="https://github.com/user-attachments/assets/87538da2-df12-4e07-83d8-7f1c324d8355" />
 
-- app/ → Contiene la lógica principal del sistema (MVC).
-- controllers/ → Manejan la lógica del sistema y peticiones del usuario.
-- models/ → Manejan la interacción con la base de datos.
-- views/ → Contienen la interfaz visual del sistema.
-- config/ → Archivos de configuración del sistema.
-- public/ → Punto de entrada del sistema y archivos públicos.
+-app/ → Contains the core logic of the system (MVC).
+-controllers/ → Handle system logic and user requests.
+-models/ → Manage interaction with the database.
+-views/ → Contain the system’s user interface.
+-config/ → System configuration files.
+-public/ → System entry point and public assets.
 
-Nota: Esta estructura de carpetas es provisional mientras progresa el proyecto.
-
+Note: This folder structure is provisional while the project is under development.
