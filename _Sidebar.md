@@ -4,7 +4,7 @@
 - [[Home]]
 - [[Product]]
 - [[General description]]
-- [[Objetivo}]]
+- [[Objetivo]]
 - [[Alcance]]
 
 ## Sistema
