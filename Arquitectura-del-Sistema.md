@@ -26,3 +26,10 @@ Encargado de procesar las solicitudes del usuario, aplicar la lógica del sistem
 
 <img width="755" height="412" alt="image" src="https://github.com/user-attachments/assets/87538da2-df12-4e07-83d8-7f1c324d8355" />
 
+- app/ → Contiene la lógica principal del sistema (MVC).
+- controllers/ → Manejan la lógica del sistema y peticiones del usuario.
+- models/ → Manejan la interacción con la base de datos.
+- views/ → Contienen la interfaz visual del sistema.
+- config/ → Archivos de configuración del sistema.
+- public/ → Punto de entrada del sistema y archivos públicos.
+
