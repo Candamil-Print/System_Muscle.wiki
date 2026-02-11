@@ -10,6 +10,7 @@
 ## Sistema
 - [[Arquitectura del Sistema]]
 - [[Tecnologías]]
+- [[Flujos del Sistema]]
 
 ## Módulos del Sistema
 - [[Modulo Miembros]]
@@ -17,6 +18,6 @@
 
 ## Negocio
 - [[Conceptos para el dominio del Sistema]]
-- [[Flujos del Sistema]]
+
 
 
