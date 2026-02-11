@@ -16,7 +16,7 @@
 ## System Modules
 - [[Sales Module]]
 - [[Inventory Module]]
-- [[Modulo Reportes]]
+- [[Reports Module]]
 - [[Notifications Module]]
 
 
