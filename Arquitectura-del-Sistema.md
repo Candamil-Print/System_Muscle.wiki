@@ -26,11 +26,11 @@ Responsible for processing user requests, applying system logic, and coordinatin
 
 <img width="755" height="412" alt="image" src="https://github.com/user-attachments/assets/87538da2-df12-4e07-83d8-7f1c324d8355" />
 
--app/ → Contains the core logic of the system (MVC).
--controllers/ → Handle system logic and user requests.
--models/ → Manage interaction with the database.
--views/ → Contain the system’s user interface.
--config/ → System configuration files.
--public/ → System entry point and public assets.
+- app/ → Contains the core logic of the system (MVC).
+- controllers/ → Handle system logic and user requests.
+- models/ → Manage interaction with the database.
+- views/ → Contain the system’s user interface.
+- config/ → System configuration files.
+- public/ → System entry point and public assets.
 
 Note: This folder structure is provisional while the project is under development.
