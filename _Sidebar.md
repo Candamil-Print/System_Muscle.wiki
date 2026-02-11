@@ -14,10 +14,10 @@
 - [[Diagramas del Sistema]]
 
 ## System Modules
-- [[Modulo Ventas]]
-- [[Modulo Inventario]]
-- [[Modulo Reportes]]
-- [[Modulo Notificaciones]]
+- [[Sales Module]]
+- [[Inventory Module]]
+- [[Reports Module]]
+- [[Notifications Module]]
 
 
 ## Prototype
