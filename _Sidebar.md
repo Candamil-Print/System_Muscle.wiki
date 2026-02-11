@@ -7,6 +7,10 @@
 - [[Objetivo]]
 - [[Alcance]]
 
+## Sistema
+- [[Arquitectura del Sistema]]
+- [[Tecnologías]]
+
 ## Módulos del Sistema
 - [[Modulo Miembros]]
 - [[Modulo Ventas]]
@@ -15,5 +19,4 @@
 - [[Conceptos para el dominio del Sistema]]
 - [[Flujos del Sistema]]
 
-## Técnico
-- [[Arquitectura del Sistema]]
+
