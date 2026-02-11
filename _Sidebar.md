@@ -14,8 +14,11 @@
 - [[Diagramas del Sistema]]
 
 ## Módulos del Sistema
-- [[Modulo Miembros]]
 - [[Modulo Ventas]]
+- [[Modulo Inventario]]
+- [[Modulo Reportes]]
+- [[Modulo Notificaciones]]
+
 
 ## Prototipo
 - [[Prototipo del Sistema]]
