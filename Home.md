@@ -7,7 +7,7 @@
 | Name | Email | Users |
 |---|---|---|
 | Juan José Candamil Pérez | yomacjc@gmail.com | Candamil-Print |
-| Jhonatan Stiven Acevedo Mendoza | jhonatanacevedo1215@gmail.com | Jhonatan1217 |
-| Samuel Monsalve Gomez | Monsalvegomezsamuel2@gmail.com | SamuelMG1088 |
+| Jhonatan Stiven Acevedo Mendoza | jhonatanacevedo1215@gmail.com | Jhonatan-Print |
+| Samuel Monsalve Gomez | Monsalvegomezsamuel2@gmail.com | Samuel-Print |
 
 Welcome to the Sistema_Muscle wiki!
