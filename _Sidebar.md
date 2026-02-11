@@ -2,7 +2,7 @@
 
 ## General
 - [[Home]]
-- [[producto]]
+- [[product]]
 - [[Descripción General]]
 - [[Objetivo]]
 - [[Alcance]]
