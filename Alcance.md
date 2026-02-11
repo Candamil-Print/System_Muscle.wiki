@@ -1,0 +1,2 @@
+## Alcance del Sistema
+"Sistema_Muscle" cubre la gestión básica operativa y administrativa del gimnasio, incluyendo miembros, ventas, inventario y reportes básicos, reemplazando los procesos manuales por gestión digital.
