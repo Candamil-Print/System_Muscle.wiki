@@ -24,4 +24,5 @@ Encargado de procesar las solicitudes del usuario, aplicar la lógica del sistem
 
 ## Estructura de las carpetas
 
-<img width="746" height="520" alt="image" src="https://github.com/user-attachments/assets/14a4bd1c-34a9-40ee-8bb2-2c4d31e96daa" />
+<img width="755" height="412" alt="image" src="https://github.com/user-attachments/assets/87538da2-df12-4e07-83d8-7f1c324d8355" />
+
