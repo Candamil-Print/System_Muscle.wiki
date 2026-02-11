@@ -8,7 +8,7 @@
 - [[Scope]]
 
 ## System
-- [System Architecture]]
+- [[System Architecture]]
 - [[Tecnologías]]
 - [[Flujos del Sistema]]
 - [[Diagramas del Sistema]]
