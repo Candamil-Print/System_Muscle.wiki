@@ -13,17 +13,17 @@
 - [[Flujos del Sistema]]
 - [[Diagramas del Sistema]]
 
-## Módulos del Sistema
+## System Modules
 - [[Modulo Ventas]]
 - [[Modulo Inventario]]
 - [[Modulo Reportes]]
 - [[Modulo Notificaciones]]
 
 
-## Prototipo
-- [[Prototipo del Sistema]]
+## Prototype
+- [[System Prototype]]
 
-## Negocio
+## Business
 - [[Conceptos para el dominio del Sistema]]
 
 
