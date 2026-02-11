@@ -7,8 +7,8 @@
 - [[Objective]]
 - [[Scope]]
 
-## Sistema
-- [[Arquitectura del Sistema]]
+## System
+- [System Architecture]]
 - [[Tecnologías]]
 - [[Flujos del Sistema]]
 - [[Diagramas del Sistema]]
