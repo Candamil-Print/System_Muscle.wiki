@@ -22,8 +22,9 @@ Maneja la presentación de la información al usuario utilizando HTML, Tailwind 
 
 Encargado de procesar las solicitudes del usuario, aplicar la lógica del sistema y coordinar la comunicación entre el Modelo y la Vista.
 
-- - [[Estructura de las carpetas]]
-Sistema_Muscle/
+## Estructura de las carpetas
+
+`Sistema_Muscle/
 │
 ├── app/
 │   ├── controllers/
@@ -39,4 +40,4 @@ Sistema_Muscle/
 │       └── img/
 │
 │
-└── docs/
+└── docs/`
