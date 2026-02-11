@@ -1,0 +1,2 @@
+## Objetivo General
+El objetivo de Sistema_Muscle es desarrollar un sistema que permita a los gimnasios automatizar sus procesos operativos y administrativos, facilitando la gestión de ventas, miembros, inventario y reportes, reemplazando los registros manuales por un sistema digital centralizado.
