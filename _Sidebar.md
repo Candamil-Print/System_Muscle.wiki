@@ -11,6 +11,7 @@
 - [[Arquitectura del Sistema]]
 - [[Tecnologías]]
 - [[Flujos del Sistema]]
+- [[Diagramas del Sistema]]
 
 ## Módulos del Sistema
 - [[Modulo Miembros]]
