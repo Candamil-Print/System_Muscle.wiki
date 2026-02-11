@@ -1,8 +1,8 @@
-# Documentación Sistema_Muscle
+# Documentation Sistema_Muscle
 
 ## General
 - [[Home]]
-- [[Producto]]
+- [[product]]
 - [[Descripción General]]
 - [[Objetivo]]
 - [[Alcance]]
