@@ -24,20 +24,4 @@ Encargado de procesar las solicitudes del usuario, aplicar la lógica del sistem
 
 ## Estructura de las carpetas
 
-`Sistema_Muscle/
-│
-├── app/
-│   ├── controllers/
-│   ├── models/
-│   └── views/
-│
-├── config/
-│
-├── public/
-│   └── assets/
-│       ├── css/
-│       ├── js/
-│       └── img/
-│
-│
-└── docs/`
+<img width="746" height="520" alt="image" src="https://github.com/user-attachments/assets/14a4bd1c-34a9-40ee-8bb2-2c4d31e96daa" />
