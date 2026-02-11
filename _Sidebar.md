@@ -9,7 +9,7 @@
 
 ## System
 - [[System Architecture]]
-- [[Tecnologías]]
+- [[Technologies]]
 - [[Flujos del Sistema]]
 - [[Diagramas del Sistema]]
 
