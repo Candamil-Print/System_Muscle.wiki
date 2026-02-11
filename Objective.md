@@ -1,0 +1,2 @@
+## General Objective
+The objective of Sistema_Muscle is to develop a system that allows gyms to automate their operational and administrative processes, facilitating the management of sales, members, inventory, and reports by replacing manual records with a centralized digital system.
