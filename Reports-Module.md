@@ -1,2 +1,2 @@
-# Historias de Usuario Reportes
-Aquí encontraremos las historias de usuario para el módulo de reportes, haciendo posible el desarrollo del mismo sin ningún conflicto.
+# Reports User Stories
+Here you will find the user stories for the reports module, enabling its development without any conflicts.
