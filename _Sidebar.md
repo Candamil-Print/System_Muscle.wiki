@@ -17,6 +17,9 @@
 - [[Modulo Miembros]]
 - [[Modulo Ventas]]
 
+## Prototipo
+- [[Prototipo del Sistema]]
+
 ## Negocio
 - [[Conceptos para el dominio del Sistema]]
 
