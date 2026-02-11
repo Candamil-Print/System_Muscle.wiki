@@ -13,7 +13,5 @@
 Resuelve problemas específicos, como lo son:
 - Registros de ventas manuales
 - Cálculos matemáticos tediosos
-- Registros de usuarios manuales
-- Gestión de información manual
 - Reportes manuales
 - Gestión de inventario manual
