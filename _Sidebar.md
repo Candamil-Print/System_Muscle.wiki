@@ -5,7 +5,7 @@
 - [[Product]]
 - [[General description]]
 - [[Objective]]
-- [[Alcance]]
+- [[Scope]]
 
 ## Sistema
 - [[Arquitectura del Sistema]]
