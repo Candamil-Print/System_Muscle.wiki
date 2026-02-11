@@ -14,7 +14,7 @@
 - [[Diagramas del Sistema]]
 
 ## System Modules
-- [[Sales Module]]
+- [[Modulo ventas]]
 - [[Inventory Module]]
 - [[Reports Module]]
 - [[Notifications Module]]
