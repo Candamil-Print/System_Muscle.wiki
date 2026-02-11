@@ -24,7 +24,7 @@
 - [[System Prototype]]
 
 ## Business
-- [[Conceptos para el dominio del Sistema]]
+- [[Domain Concepts for the System]]
 
 
 
