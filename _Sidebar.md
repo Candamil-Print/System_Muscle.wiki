@@ -14,7 +14,7 @@
 - [[Diagramas del Sistema]]
 
 ## Módulos del Sistema
-- [Modulo Miembros](Módulos del Sistema/Historias de Usuario - Miembros)
+- [[Modulo Miembros]]
 - [[Modulo Ventas]]
 
 ## Prototipo
