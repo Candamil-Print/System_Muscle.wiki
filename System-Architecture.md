@@ -24,8 +24,6 @@ Responsible for processing user requests, applying system logic, and coordinatin
 
 ## Folder Structure
 
-## 📁 Estructura del Proyecto
-
 ```text
 mi-app/
 │
