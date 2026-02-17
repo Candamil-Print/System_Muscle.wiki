@@ -10,7 +10,7 @@
 ## System
 - [[System Architecture]]
 - [[Technologies]]
-- [[Flujos del Sistema]]
+- [[System Flows]]
 - [[Diagramas del Sistema]]
 
 ## System Modules
