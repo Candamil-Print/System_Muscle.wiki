@@ -24,13 +24,122 @@ Responsible for processing user requests, applying system logic, and coordinatin
 
 ## Folder Structure
 
-<img width="755" height="412" alt="image" src="https://github.com/user-attachments/assets/87538da2-df12-4e07-83d8-7f1c324d8355" />
+`mi-app/`
+`│`
+`├── apps/`
+`│   │`
+`│   ├── backend/`
+`│   │   ├── src/`
+`│   │   │   ├── config/`
+`│   │   │   ├── models/`
+`│   │   │   ├── controllers/`
+`│   │   │   ├── routes/`
+`│   │   │   ├── middlewares/`
+`│   │   │   ├── services/`
+`│   │   │   ├── validators/`
+`│   │   │   ├── utils/`
+`│   │   │   ├── constants/`
+`│   │   │   └── loaders/`
+`│   │   │`
+`│   │   ├── migrations/`
+`│   │   ├── seeds/`
+`│   │   ├── tests/`
+`│   │   ├── logs/`
+`│   │   └── docs/`
+`│   │`
+`│   ├── frontend/`
+`│   │   ├── src/`
+`│   │   │   ├── app/`
+`│   │   │   ├── views/`
+`│   │   │   ├── components/`
+`│   │   │   │   ├── ui/`
+`│   │   │   │   └── layout/`
+`│   │   │   ├── features/`
+`│   │   │   ├── hooks/`
+`│   │   │   ├── context/`
+`│   │   │   ├── services/`
+`│   │   │   ├── store/`
+`│   │   │   ├── utils/`
+`│   │   │   ├── constants/`
+`│   │   │   ├── assets/`
+`│   │   │   │   ├── images/`
+`│   │   │   │   ├── icons/`
+`│   │   │   │   └── fonts/`
+`│   │   │   └── styles/`
+`│   │   │`
+`│   │   ├── public/`
+`│   │   ├── tests/`
+`│   │   └── docs/`
+`│   │`
+`│   ├── desktop/`
+`│   │   ├── src/`
+`│   │   │   ├── main/`
+`│   │   │   │   ├── windows/`
+`│   │   │   │   ├── ipc/`
+`│   │   │   │   ├── menus/`
+`│   │   │   │   ├── tray/`
+`│   │   │   │   └── utils/`
+`│   │   │   │`
+`│   │   │   ├── preload/`
+`│   │   │   ├── config/`
+`│   │   │   └── assets/`
+`│   │   │       ├── icons/`
+`│   │   │       └── images/`
+`│   │   │`
+`│   │   ├── dist/`
+`│   │   ├── build/`
+`│   │   ├── installers/`
+`│   │   └── logs/`
+`│`
+`├── packages/`
+`│   ├── shared/`
+`│   │   ├── types/`
+`│   │   ├── constants/`
+`│   │   ├── validators/`
+`│   │   ├── utils/`
+`│   │   ├── dto/`
+`│   │   └── interfaces/`
+`│   │`
+`│   └── config/`
+`│       ├── eslint/`
+`│       ├── prettier/`
+`│       └── tailwind/`
+`│`
+`├── infrastructure/`
+`│   ├── docker/`
+`│   │   ├── backend/`
+`│   │   ├── mysql/`
+`│   │   └── desktop/`
+`│   │`
+`│   ├── nginx/`
+`│   └── scripts/`
+`│`
+`├── scripts/`
+`│   ├── dev/`
+`│   ├── build/`
+`│   ├── database/`
+`│   └── release/`
+`│`
+`├── tests/`
+`│   ├── e2e/`
+`│   ├── integration/`
+`│   └── unit/`
+`│`
+`├── .github/`
+`│   └── workflows/`
+`│`
+`├── .husky/`
+`│`
+`├── docs/`
+`│   ├── architecture/`
+`│   ├── api/`
+`│   └── diagrams/`
+`│`
+`└── tools/`
+    `├── generators/`
+    `└── cli/`
 
-- app/ → Contains the core logic of the system (MVC).
-- controllers/ → Handle system logic and user requests.
-- models/ → Manage interaction with the database.
-- views/ → Contain the system’s user interface.
-- config/ → System configuration files.
-- public/ → System entry point and public assets.
+
+
 
 Note: This folder structure is provisional while the project is under development.
