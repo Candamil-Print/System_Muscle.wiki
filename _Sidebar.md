@@ -21,7 +21,7 @@
 
 ## Users Stories
 - [[Admin Users Stories]]
-- [[Reception Users Stories]
+- [[Reception Users Stories]]
 
 
 ## Prototype
