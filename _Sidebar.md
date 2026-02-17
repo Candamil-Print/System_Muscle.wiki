@@ -11,7 +11,7 @@
 - [[System Architecture]]
 - [[Technologies]]
 - [[System Flows]]
-- [[Diagramas del Sistema]]
+- [[Diagrams System]]
 
 ## System Modules
 - [[Sales Module]]
