@@ -24,7 +24,10 @@ Responsible for processing user requests, applying system logic, and coordinatin
 
 ## Folder Structure
 
-_mi-app/
+## 📁 Estructura del Proyecto
+
+```text
+mi-app/
 │
 ├── apps/
 │   │
@@ -138,7 +141,7 @@ _mi-app/
 └── tools/
     ├── generators/
     └── cli/
-_
+```
 
 
 
