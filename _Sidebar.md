@@ -19,6 +19,10 @@
 - [[Reports Module]]
 - [[Notifications Module]]
 
+## Users Stories
+- [[Admin Users Stories]]
+- [[Reception Users Stories]
+
 
 ## Prototype
 - [[System Prototype]]
