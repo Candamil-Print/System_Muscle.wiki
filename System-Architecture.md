@@ -24,121 +24,121 @@ Responsible for processing user requests, applying system logic, and coordinatin
 
 ## Folder Structure
 
-`mi-app/`
-`│`
-`├── apps/`
-`│   │`
-`│   ├── backend/`
-`│   │   ├── src/`
-`│   │   │   ├── config/`
-`│   │   │   ├── models/`
-`│   │   │   ├── controllers/`
-`│   │   │   ├── routes/`
-`│   │   │   ├── middlewares/`
-`│   │   │   ├── services/`
-`│   │   │   ├── validators/`
-`│   │   │   ├── utils/`
-`│   │   │   ├── constants/`
-`│   │   │   └── loaders/`
-`│   │   │`
-`│   │   ├── migrations/`
-`│   │   ├── seeds/`
-`│   │   ├── tests/`
-`│   │   ├── logs/`
-`│   │   └── docs/`
-`│   │`
-`│   ├── frontend/`
-`│   │   ├── src/`
-`│   │   │   ├── app/`
-`│   │   │   ├── views/`
-`│   │   │   ├── components/`
-`│   │   │   │   ├── ui/`
-`│   │   │   │   └── layout/`
-`│   │   │   ├── features/`
-`│   │   │   ├── hooks/`
-`│   │   │   ├── context/`
-`│   │   │   ├── services/`
-`│   │   │   ├── store/`
-`│   │   │   ├── utils/`
-`│   │   │   ├── constants/`
-`│   │   │   ├── assets/`
-`│   │   │   │   ├── images/`
-`│   │   │   │   ├── icons/`
-`│   │   │   │   └── fonts/`
-`│   │   │   └── styles/`
-`│   │   │`
-`│   │   ├── public/`
-`│   │   ├── tests/`
-`│   │   └── docs/`
-`│   │`
-`│   ├── desktop/`
-`│   │   ├── src/`
-`│   │   │   ├── main/`
-`│   │   │   │   ├── windows/`
-`│   │   │   │   ├── ipc/`
-`│   │   │   │   ├── menus/`
-`│   │   │   │   ├── tray/`
-`│   │   │   │   └── utils/`
-`│   │   │   │`
-`│   │   │   ├── preload/`
-`│   │   │   ├── config/`
-`│   │   │   └── assets/`
-`│   │   │       ├── icons/`
-`│   │   │       └── images/`
-`│   │   │`
-`│   │   ├── dist/`
-`│   │   ├── build/`
-`│   │   ├── installers/`
-`│   │   └── logs/`
-`│`
-`├── packages/`
-`│   ├── shared/`
-`│   │   ├── types/`
-`│   │   ├── constants/`
-`│   │   ├── validators/`
-`│   │   ├── utils/`
-`│   │   ├── dto/`
-`│   │   └── interfaces/`
-`│   │`
-`│   └── config/`
-`│       ├── eslint/`
-`│       ├── prettier/`
-`│       └── tailwind/`
-`│`
-`├── infrastructure/`
-`│   ├── docker/`
-`│   │   ├── backend/`
-`│   │   ├── mysql/`
-`│   │   └── desktop/`
-`│   │`
-`│   ├── nginx/`
-`│   └── scripts/`
-`│`
-`├── scripts/`
-`│   ├── dev/`
-`│   ├── build/`
-`│   ├── database/`
-`│   └── release/`
-`│`
-`├── tests/`
-`│   ├── e2e/`
-`│   ├── integration/`
-`│   └── unit/`
-`│`
-`├── .github/`
-`│   └── workflows/`
-`│`
-`├── .husky/`
-`│`
-`├── docs/`
-`│   ├── architecture/`
-`│   ├── api/`
-`│   └── diagrams/`
-`│`
-`└── tools/`
-    `├── generators/`
-    `└── cli/`
-
+_mi-app/
+│
+├── apps/
+│   │
+│   ├── backend/
+│   │   ├── src/
+│   │   │   ├── config/
+│   │   │   ├── models/
+│   │   │   ├── controllers/
+│   │   │   ├── routes/
+│   │   │   ├── middlewares/
+│   │   │   ├── services/
+│   │   │   ├── validators/
+│   │   │   ├── utils/
+│   │   │   ├── constants/
+│   │   │   └── loaders/
+│   │   │
+│   │   ├── migrations/
+│   │   ├── seeds/
+│   │   ├── tests/
+│   │   ├── logs/
+│   │   └── docs/
+│   │
+│   ├── frontend/
+│   │   ├── src/
+│   │   │   ├── app/
+│   │   │   ├── views/
+│   │   │   ├── components/
+│   │   │   │   ├── ui/
+│   │   │   │   └── layout/
+│   │   │   ├── features/
+│   │   │   ├── hooks/
+│   │   │   ├── context/
+│   │   │   ├── services/
+│   │   │   ├── store/
+│   │   │   ├── utils/
+│   │   │   ├── constants/
+│   │   │   ├── assets/
+│   │   │   │   ├── images/
+│   │   │   │   ├── icons/
+│   │   │   │   └── fonts/
+│   │   │   └── styles/
+│   │   │
+│   │   ├── public/
+│   │   ├── tests/
+│   │   └── docs/
+│   │
+│   ├── desktop/
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   ├── windows/
+│   │   │   │   ├── ipc/
+│   │   │   │   ├── menus/
+│   │   │   │   ├── tray/
+│   │   │   │   └── utils/
+│   │   │   │
+│   │   │   ├── preload/
+│   │   │   ├── config/
+│   │   │   └── assets/
+│   │   │       ├── icons/
+│   │   │       └── images/
+│   │   │
+│   │   ├── dist/
+│   │   ├── build/
+│   │   ├── installers/
+│   │   └── logs/
+│
+├── packages/
+│   ├── shared/
+│   │   ├── types/
+│   │   ├── constants/
+│   │   ├── validators/
+│   │   ├── utils/
+│   │   ├── dto/
+│   │   └── interfaces/
+│   │
+│   └── config/
+│       ├── eslint/
+│       ├── prettier/
+│       └── tailwind/
+│
+├── infrastructure/
+│   ├── docker/
+│   │   ├── backend/
+│   │   ├── mysql/
+│   │   └── desktop/
+│   │
+│   ├── nginx/
+│   └── scripts/
+│
+├── scripts/
+│   ├── dev/
+│   ├── build/
+│   ├── database/
+│   └── release/
+│
+├── tests/
+│   ├── e2e/
+│   ├── integration/
+│   └── unit/
+│
+├── .github/
+│   └── workflows/
+│
+├── .husky/
+│
+├── docs/
+│   ├── architecture/
+│   ├── api/
+│   └── diagrams/
+│
+└── tools/
+    ├── generators/
+    └── cli/
+_
 
 
 
