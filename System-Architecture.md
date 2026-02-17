@@ -14,7 +14,7 @@ It handles queries, insertions, updates, and deletions of information.
 ## View
 
 Responsible for the system’s visual interface.
-It manages the presentation of information to the user using HTML, Tailwind CSS, and JavaScript.
+It manages the presentation of information to the user using HTML, Tailwind CSS, React and Javascript.
 
 ***
 
