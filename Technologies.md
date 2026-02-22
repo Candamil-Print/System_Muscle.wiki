@@ -6,5 +6,5 @@ The development of Sistema_Muscle will be carried out using the following techno
 - Node.JS — Backend development and system logic
 - MySQL — Database management and storage
 - React.JS — User interface development
-- Tailwind CSS — Framework for styling and responsive design
+- CSS — Stylinig 
 - GitHub — Version control and repository management
