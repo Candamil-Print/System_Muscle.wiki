@@ -1,5 +1,5 @@
 
-<img width="299" height="168" alt="Bajoterra_Banner" src="https://github.com/user-attachments/assets/d818cce3-e921-4e8c-93d7-83c9af310d57" />
+<img width="1200" height="600" alt="Bajoterra_Banner" src="https://github.com/user-attachments/assets/d818cce3-e921-4e8c-93d7-83c9af310d57" />
 
 
 
