@@ -10,6 +10,6 @@
 | Juan José Candamil Pérez | yomacjc@gmail.com | Candamil-Print |
 | Jhonatan Stiven Acevedo Mendoza | jhonatanacevedo1215@gmail.com | Jhonatan-Print |
 | Samuel Monsalve Gomez | Monsalvegomezsamuel2@gmail.com | Samuel-Print |
-| Kevin Duarte Urtado | hh.andress78@gmail.com | kev-dev-v |
+| Kevin Duarte Hurtado | hh.andress78@gmail.com | kev-dev-v |
 
 Welcome to the Sistema_Muscle wiki!
