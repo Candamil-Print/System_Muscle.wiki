@@ -2,9 +2,9 @@
 
 The development of Sistema_Muscle will be carried out using the following technologies:
 
-- Electron — Allow build desktop aplication
-- Node.JS — Backend development and system logic
-- MySQL — Database management and storage
-- React.JS — User interface development
-- CSS — Stylinig 
+- Tauri— Allow build desktop aplication
+- Rust — Backend development and system logic
+- SQLite — Database management and storage
+- SleveKid — User interface development
+- TailwindCSS — Stylinig 
 - GitHub — Version control and repository management
