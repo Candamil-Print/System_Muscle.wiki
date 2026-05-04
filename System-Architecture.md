@@ -13,7 +13,7 @@ It handles queries, insertions, updates, and deletions of information.
 
 ## View
 
-Responsible for the visual interface of the system. Manage the presentation of information to the user using TypeScript and Sveltekit
+Responsible for the visual interface of the system. Manage the presentation of information to the user using TypeScript, TailwindCSS  and Sveltekit
 
 ***
 
