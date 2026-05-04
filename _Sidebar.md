@@ -13,12 +13,6 @@
 - [[System Flows]]
 - [[Diagrams System]]
 
-## System Modules
-- [[Sales Module]]
-- [[Inventory Module]]
-- [[Reports Module]]
-- [[Notifications Module]]
-
 ## Users Stories
 - [[Admin Users Stories]]
 - [[Reception Users Stories]]
