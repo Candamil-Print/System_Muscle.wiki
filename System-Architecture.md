@@ -26,9 +26,9 @@ Responsible for processing user requests, applying system logic, and coordinatin
 
 System_Muscle/
 │
-├── src/                                    ← SvelteKit (frontend principal)
-│   ├── routes/                             ← páginas y navegación
-│   │   ├── (auth)/                         ← grupo: login, register
+├── src/                                    
+│   ├── routes/                             
+│   │   ├── (auth)/                         
 │   │   ├── (app)/                          ← grupo: dashboard, módulos
 │   │   └── +layout.svelte
 │   │
@@ -50,9 +50,9 @@ System_Muscle/
 │           ├── icons/
 │           └── fonts/
 │
-├── src-tauri/                              ← Rust (obligatorio de Tauri)
+├── src-tauri/                              
 │   ├── src/
-│   │   ├── commands/                       ← funciones que llama el frontend
+│   │   ├── commands/                       
 │   │   │   ├── workout_commands.rs
 │   │   │   ├── nutrition_commands.rs
 │   │   │   └── mod.rs
