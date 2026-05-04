@@ -26,51 +26,51 @@ Responsible for processing user requests, applying system logic, and coordinatin
 
 System_Muscle/
 │
-├── src/                                    
-│   ├── routes/                             
-│   │   ├── (auth)/                         
-│   │   ├── (app)/                          
+├── src/
+│   ├── routes/
+│   │   ├── (auth)/
+│   │   ├── (app)/
 │   │   └── +layout.svelte
 │   │
-│   └── lib/                                ← todo lo importable con $lib/
+│   └── lib/
 │       ├── components/
-│       │   ├── ui/                         ← Button, Input, Modal, Card...
-│       │   └── layout/                     ← Sidebar, Navbar, Footer...
-│       ├── features/                       ← módulos por funcionalidad
+│       │   ├── ui/
+│       │   └── layout/
+│       ├── features/
 │       │   ├── workouts/
 │       │   ├── nutrition/
 │       │   └── progress/
-│       ├── stores/                         ← estado global (writable, derived)
-│       ├── services/                       ← llamadas a Rust via invoke()
-│       ├── utils/                          ← funciones helper
-│       ├── constants/                      ← valores fijos de la app
-│       ├── types/                          ← interfaces TypeScript
+│       ├── stores/
+│       ├── services/
+│       ├── utils/
+│       ├── constants/
+│       ├── types/
 │       └── assets/
 │           ├── images/
 │           ├── icons/
 │           └── fonts/
 │
-├── src-tauri/                              
+├── src-tauri/
 │   ├── src/
-│   │   ├── commands/                       
+│   │   ├── commands/
 │   │   │   ├── workout_commands.rs
 │   │   │   ├── nutrition_commands.rs
 │   │   │   └── mod.rs
-│   │   ├── models/                         ← structs de base de datos
-│   │   ├── services/                       ← lógica de negocio en Rust
-│   │   ├── database/                       ← SQLite, migraciones
+│   │   ├── models/
+│   │   ├── services/
+│   │   ├── database/
 │   │   │   ├── migrations/
 │   │   │   └── db.rs
-│   │   ├── config/                         ← configuración de la app
-│   │   ├── utils/                          ← helpers en Rust
-│   │   ├── errors/                         ← tipos de error personalizados
-│   │   ├── lib.rs                          ← registro de comandos
-│   │   └── main.rs                         ← punto de entrada
-│   ├── icons/                              ← ícono de la app (todos los tamaños)
-│   ├── capabilities/                       ← permisos de seguridad Tauri 2
-│   └── tauri.conf.json                     ← config nombre, versión, ventana
+│   │   ├── config/
+│   │   ├── utils/
+│   │   ├── errors/
+│   │   ├── lib.rs
+│   │   └── main.rs
+│   ├── icons/
+│   ├── capabilities/
+│   └── tauri.conf.json
 │
-├── static/                                 ← archivos públicos estáticos
+├── static/
 │
 ├── tests/
 │   ├── unit/
@@ -78,12 +78,12 @@ System_Muscle/
 │
 ├── docs/
 │   ├── architecture/
-│   └── api/                               ← documentación de comandos Rust
+│   └── api/
 │
-├── scripts/                               ← automatización: build, release
+├── scripts/
 │
 ├── .github/
-│   └── workflows/                         ← CI/CD automático
+│   └── workflows/
 │
 ├── package.json
 ├── svelte.config.js
