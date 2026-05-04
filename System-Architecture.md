@@ -24,122 +24,72 @@ Responsible for processing user requests, applying system logic, and coordinatin
 
 ## Folder Structure
 
-```text
-mi-app/
+System_Muscle/
 │
-├── apps/
-│   │
-│   ├── backend/
-│   │   ├── src/
-│   │   │   ├── config/
-│   │   │   ├── models/
-│   │   │   ├── controllers/
-│   │   │   ├── routes/
-│   │   │   ├── middlewares/
-│   │   │   ├── services/
-│   │   │   ├── validators/
-│   │   │   ├── utils/
-│   │   │   ├── constants/
-│   │   │   └── loaders/
-│   │   │
-│   │   ├── migrations/
-│   │   ├── seeds/
-│   │   ├── tests/
-│   │   ├── logs/
-│   │   └── docs/
-│   │
-│   ├── frontend/
-│   │   ├── src/
-│   │   │   ├── app/
-│   │   │   ├── views/
-│   │   │   ├── components/
-│   │   │   │   ├── ui/
-│   │   │   │   └── layout/
-│   │   │   ├── features/
-│   │   │   ├── hooks/
-│   │   │   ├── context/
-│   │   │   ├── services/
-│   │   │   ├── store/
-│   │   │   ├── utils/
-│   │   │   ├── constants/
-│   │   │   ├── assets/
-│   │   │   │   ├── images/
-│   │   │   │   ├── icons/
-│   │   │   │   └── fonts/
-│   │   │   └── styles/
-│   │   │
-│   │   ├── public/
-│   │   ├── tests/
-│   │   └── docs/
-│   │
-│   ├── desktop/
-│   │   ├── src/
-│   │   │   ├── main/
-│   │   │   │   ├── windows/
-│   │   │   │   ├── ipc/
-│   │   │   │   ├── menus/
-│   │   │   │   ├── tray/
-│   │   │   │   └── utils/
-│   │   │   │
-│   │   │   ├── preload/
-│   │   │   ├── config/
-│   │   │   └── assets/
-│   │   │       ├── icons/
-│   │   │       └── images/
-│   │   │
-│   │   ├── dist/
-│   │   ├── build/
-│   │   ├── installers/
-│   │   └── logs/
+├── src/ SvelteKit← frontend principal
+│ ├── routes/← páginas y navegación
+│ │ ├── (auth)/← grupo: login, register
+│ │ ├── (app)/← grupo: dashboard, módulos
+│ │ └── +layout.svelte
+│ │
+│ └── lib/← todo lo importable con $lib/
+│ ├── components/
+│ │ ├── ui/← Button, Input, Modal, Card...
+│ │ └── layout/← Sidebar, Navbar, Footer...
+│ ├── features/← módulos por funcionalidad
+│ │ ├── workouts/
+│ │ ├── nutrition/
+│ │ └── progress/
+│ ├── stores/← estado global (writable, derived)
+│ ├── services/← llamadas a Rust via invoke()
+│ ├── utils/← funciones helper
+│ ├── constants/← valores fijos de la app
+│ ├── types/← interfaces TypeScript
+│ └── assets/
+│ ├── images/
+│ ├── icons/
+│ └── fonts/
 │
-├── packages/
-│   ├── shared/
-│   │   ├── types/
-│   │   ├── constants/
-│   │   ├── validators/
-│   │   ├── utils/
-│   │   ├── dto/
-│   │   └── interfaces/
-│   │
-│   └── config/
-│       ├── eslint/
-│       ├── prettier/
-│       └── tailwind/
+├── src-tauri/ Rust← obligatorio de Tauri
+│ ├── src/
+│ │ ├── commands/← funciones que llama el frontend
+│ │ │ ├── workout_commands.rs
+│ │ │ ├── nutrition_commands.rs
+│ │ │ └── mod.rs
+│ │ ├── models/← structs de base de datos
+│ │ ├── services/← lógica de negocio en Rust
+│ │ ├── database/← SQLite, migraciones
+│ │ │ ├── migrations/
+│ │ │ └── db.rs
+│ │ ├── config/← configuración de la app
+│ │ ├── utils/← helpers en Rust
+│ │ ├── errors/← tipos de error personalizados
+│ │ ├── lib.rs← registro de comandos
+│ │ └── main.rs← punto de entrada
+│ ├── icons/← ícono de la app (todos los tamaños)
+│ ├── capabilities/← permisos de seguridad Tauri 2
+│ └── tauri.conf.json← config nombre, versión, ventana
 │
-├── infrastructure/
-│   ├── docker/
-│   │   ├── backend/
-│   │   ├── mysql/
-│   │   └── desktop/
-│   │
-│   ├── nginx/
-│   └── scripts/
+├── static/← archivos públicos estáticos
 │
-├── scripts/
-│   ├── dev/
-│   ├── build/
-│   ├── database/
-│   └── release/
-│
-├── tests/
-│   ├── e2e/
-│   ├── integration/
-│   └── unit/
-│
-├── .github/
-│   └── workflows/
-│
-├── .husky/
+├── tests/ testing
+│ ├── unit/
+│ └── e2e/
 │
 ├── docs/
-│   ├── architecture/
-│   ├── api/
-│   └── diagrams/
+│ ├── architecture/
+│ └── api/← doc de comandos Rust
 │
-└── tools/
-    ├── generators/
-    └── cli/
-```
+├── scripts/← automatización: build, release
+│
+├── .github/
+│ └── workflows/← CI/CD automático
+│
+├── package.json
+├── svelte.config.js
+├── vite.config.js
+├── tsconfig.json
+└── .gitignore
 
 
 
