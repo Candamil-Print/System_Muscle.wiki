@@ -29,7 +29,7 @@ System_Muscle/
 ├── src/                                    
 │   ├── routes/                             
 │   │   ├── (auth)/                         
-│   │   ├── (app)/                          ← grupo: dashboard, módulos
+│   │   ├── (app)/                          
 │   │   └── +layout.svelte
 │   │
 │   └── lib/                                ← todo lo importable con $lib/
