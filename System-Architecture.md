@@ -24,6 +24,7 @@ Responsible for processing user requests, applying system logic, and coordinatin
 
 ## Folder Structure
 
+text'''
 System_Muscle/
 │
 ├── src/
@@ -90,5 +91,6 @@ System_Muscle/
 ├── vite.config.js
 ├── tsconfig.json
 └── .gitignore
+'''
 
 Note: This folder structure is provisional while the project is under development.
