@@ -23,8 +23,7 @@ It manages the presentation of information to the user using HTML, Tailwind CSS,
 Responsible for processing user requests, applying system logic, and coordinating communication between the Model and the View.
 
 ## Folder Structure
-
-text'''
+```
 System_Muscle/
 │
 ├── src/
@@ -91,6 +90,6 @@ System_Muscle/
 ├── vite.config.js
 ├── tsconfig.json
 └── .gitignore
-'''
+```
 
 Note: This folder structure is provisional while the project is under development.
